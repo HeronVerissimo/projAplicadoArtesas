@@ -1,0 +1,18 @@
+Dicionário de Dados
+Entidade	Atributo	Tipo	Descrição
+Artesão		id		int	Identificador único do artesão (PK)
+Artesão		nome		string	Nome completo do artesão
+Artesão		email		string	Email do artesão
+Artesão		telefone	string	Número de contato
+Artesão		redes_sociais	string	Links das redes sociais
+Produto		id		int	Identificador único do produto (PK)
+Produto		nome		string	Nome do produto
+Produto		descrição	string	Descrição detalhada do produto
+Produto		preco		decimal	Preço do produto
+Produto		imagem_url	string	URL da imagem do produto
+Produto		id_artesao	int	Identificador do artesão (FK)
+Contato		id		int	Identificador único do contato (PK)
+Contato		nome_usuario	string	Nome do usuário interessado
+Contato		email_usuario	string	Email do usuário interessado
+Contato		mensagem	string	Conteúdo da mensagem
+Contato		id_produto	int	Identificador do produto associado (FK)
